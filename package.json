@@ -1,0 +1,9 @@
+{
+  "name": "iptv-player-pro",
+  "version": "1.0.0",
+  "description": "IPTV Player Pro com proxy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
